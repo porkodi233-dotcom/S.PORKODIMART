@@ -1,0 +1,46 @@
+            }
+            else if (choice == 2) {
+
+                System.out.print("Enter Product ID: ");
+                int id = sc.nextInt();
+
+                if (id >= 1 && id <= 25) {
+
+                    cart.add(products[id - 1]);
+
+                    System.out.println(
+                        products[id - 1].name +
+                        " added to KodiMart cart!");
+
+                } else {
+
+                    System.out.println("Invalid Product ID!");
+                }
+            }
+
+            else if (choice == 3) {
+
+                if (cart.isEmpty()) {
+
+                    System.out.println("KodiMart Cart is empty!");
+
+                } else {
+
+                    double total = 0;
+
+                    System.out.println(
+                        "\n========== KODIMART CART ==========");
+
+                    for (Product p : cart) {
+
+                        System.out.println(
+                            p.name + " - Rs." + p.price);
+
+                        total += p.price;
+                    }
+
+                    System.out.println("--------------------------------------");
+                    System.out.println(
+                        "Total Amount = Rs." + total);
+                }
+            }
